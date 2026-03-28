@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: travel-mcp-wrapper
+
+rapidapi:
+  key: ${RAPIDAPI_KEY:b9534cae06msh82060b2ca21a52fp19878bjsn7cfa4b064397}
+  host: ${RAPIDAPI_HOST:flights-scraper-real-time.p.rapidapi.com}
+  base-url: ${RAPIDAPI_BASE_URL:https://flights-scraper-real-time.p.rapidapi.com}
+  autocomplete-path: ${RAPIDAPI_AUTOCOMPLETE_PATH:/flights/auto-complete}
+  search-one-way-path: ${RAPIDAPI_SEARCH_ONEWAY_PATH:/flights/search-oneway}
+
+logging:
+  level:
+    root: INFO
+    com.example.travelmcp: INFO
